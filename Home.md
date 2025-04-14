@@ -1,6 +1,3 @@
-Wybrałem opcję **c) OBS Studio – konfiguracja sceny o nazwie Prezentacja-Ext z 3 źródłami obrazu**. Poniżej znajduje się instrukcja w formacie Markdown, gotowa do publikacji w repozytorium GitHub.
-
----
 
 # Instrukcja konfiguracji sceny "Prezentacja-Ext" w OBS Studio
 
